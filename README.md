@@ -25,9 +25,18 @@ Unpack the folder, then add the `.exe` as a UCI engine in a chess program such a
 
 There is no opening book of its own and no pondering.
 
-## About the engine
+## Techniques used
 
-Monte Carlo tree search (PUCT), guided by a small transformer network of our own design: one token per square, 8 layers, a move head, a win/draw/loss head and a moves-left head. It uses one processor thread. A short alpha-beta search checks the chosen move for blunders.
+A general overview; well-known methods from chess programming and machine learning, in our own program.
+
+- **Neural network:** a small transformer (attention-based) network of our own design.
+- **What the network predicts:** good moves, the chances of a win, draw or loss, and how long the game will last.
+- **Training:** supervised learning from scratch, continued in rounds. Each new round must do well in a match against the previous one.
+- **Search:** Monte Carlo tree search (PUCT), guided by the network, with a cache for positions already evaluated.
+- **Blunder check:** a short alpha-beta search checks the chosen move.
+- **Searchless mode:** the network can also play at once, without any search.
+- **Speed:** hand-tuned processor instructions (AVX2), so no graphics card is needed. It uses one processor thread.
+- **Endgames:** Syzygy tablebases (optional).
 
 ## Origin
 
