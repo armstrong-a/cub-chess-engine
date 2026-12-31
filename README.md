@@ -37,4 +37,4 @@ Monte Carlo tree search (PUCT), guided by a small transformer network of our own
 
 ## Strength
 
-Our own estimate for the previous network was about 2550 on the CCRL 40/15 scale (80 games at 20s + 0.2s, one thread, 5-piece tablebases, against Toga II 1.3.1, Ruffian 1.0.5, SOS 5.1, AnMon 5.75 and Hermann 2.8). The network in this version then beat that one by about 60 Elo (plus or minus 41) in 200 games. These are estimates, not official ratings.
+Our own estimate is about 2640 on the CCRL 40/15 scale (95% range 2590 to 2700): 160 games at 20s + 0.2s, one thread, 5-piece tablebases, against Toga II 1.3.1, Ruffian 1.0.5, SOS 5.1, AnMon 5.75 and Hermann 2.8. It is an estimate, not an official rating.
