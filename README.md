@@ -29,6 +29,8 @@ There is no opening book of its own and no pondering.
 
 A general overview; well-known methods from chess programming and machine learning, in our own program.
 
+![Diagram: a neural network looks at the position and guides a tree search; a blunder check follows before the move is played](how-it-chooses-a-move.svg)
+
 - **Neural network:** a small transformer (attention-based) network of our own design.
 - **What the network predicts:** good moves, the chances of a win, draw or loss, and how long the game will last.
 - **Training:** supervised learning from scratch, continued in rounds. Each new round must do well in a match against the previous one.
@@ -37,6 +39,8 @@ A general overview; well-known methods from chess programming and machine learni
 - **Searchless mode:** the network can also play at once, without any search.
 - **Speed:** hand-tuned processor instructions (AVX2), so no graphics card is needed. It uses one processor thread.
 - **Endgames:** Syzygy tablebases (optional).
+
+![Diagram: in the search tree, the best move gets most of the search](growing-the-tree.svg)
 
 ## Origin
 
