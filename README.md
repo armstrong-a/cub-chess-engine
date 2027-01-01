@@ -8,7 +8,7 @@ This page offers the program only. The source code is not public.
 
 ## The download
 
-One file, `cub-1.0-avx2.exe`. The neural network is inside it, so no other file is needed.
+One file, `cub-1.1-avx2.exe`. The neural network is inside it, so no other file is needed.
 
 It needs a processor with AVX2 (most computers since about 2015). It does not need a graphics card.
 
@@ -50,4 +50,6 @@ A general overview; well-known methods from chess programming and machine learni
 
 ## Strength
 
-Our own estimate is about 2640 on the CCRL 40/15 scale (95% range 2590 to 2700): 160 games at 20s + 0.2s, one thread, 5-piece tablebases, against Toga II 1.3.1, Ruffian 1.0.5, SOS 5.1, AnMon 5.75 and Hermann 2.8. It is an estimate, not an official rating.
+Version 1.1 has a further-trained network. In our 600-game test at 20s + 0.2s it scored 264 wins, 159 draws and 177 losses against version 1.0: about 50 Elo stronger (51 +/- 23).
+
+Our own estimate for version 1.0 was about 2640 on the CCRL 40/15 scale (95% range 2590 to 2700), from 160 games against five other engines. Version 1.1 has not been measured on that scale yet. These are estimates, not official ratings.
